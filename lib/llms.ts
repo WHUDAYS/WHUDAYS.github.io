@@ -36,7 +36,7 @@ export const llmExport = llms({ ...source, getPageTree: getTextTree }, {
   async renderPage(page) {
     const content = page.data.layout === 'home'
       ? `# ${page.data.title}\n\n${page.data.description}\n\n${(page.data.features ?? []).map((feature: { title: string; link: string }) => `- [${feature.title}](${feature.link})`).join('\n')}`
-      : await page.data.getText('processed', { components: llmComponents });
+      : await source.getPage(page.slugs, { props: { components: llmComponents } })!.data.getText('processed');
     return `<!-- Source: ${site.url}${getCanonicalPath(page.path)} -->\n\n${content}`;
   },
 });
