@@ -142,6 +142,10 @@
         "collapsed": true,
         "items": [
           {
+            "text": "2026迎新",
+            "link": "/activity/2026/welcome-party"
+          },
+          {
             "text": "2025迎新",
             "link": "/activity/2025/welcome-party"
           },
@@ -159,6 +163,10 @@
         "text": "冬日祭系列",
         "collapsed": true,
         "items": [
+          {
+            "text": "第十五届冬日祭（2026）",
+            "link": "/activity/2026/winter-festival/"
+          },
           {
             "text": "第十四届春日祭（2026）",
             "link": "/activity/2025/spring-festival"
