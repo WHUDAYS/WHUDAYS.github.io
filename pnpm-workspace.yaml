@@ -5,5 +5,5 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - fumadocs-core@16.20.1
   - '@fumadocs/base-ui@16.20.1'
-  - fumadocs-mdx@15.6.6
+  - fumadocs-mdx@16.0.1
   - fumadocs-page-history@0.5.1
