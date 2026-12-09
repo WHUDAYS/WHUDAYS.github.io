@@ -60,8 +60,8 @@ export default async function Page({ params }: Props) {
   return <DocsLayout {...baseOptions()} links={[]} tree={getLayoutTree(page.url)} tabs={sectionTabs}>
     <CanonicalUrl path={getCanonicalPath(page.path)} />
     <BreadcrumbSchema url={page.url} section={page.slugs[0]} />
-    <DocsPage id="main-content" toc={toc} footer={{ items: getPagination(page.url) }} breadcrumb={{ includeRoot: { url: `/${page.slugs[0]}/` }, includePage: true, 'aria-label': '当前位置' }} tableOfContent={{ enabled: outline !== false, style: 'clerk' }} tableOfContentPopover={{ enabled: outline !== false, style: 'clerk' }}>
-      <DocsBody><div data-search-content>{content}<span data-search-content-end /></div></DocsBody>
+    <DocsPage toc={toc} footer={{ items: getPagination(page.url) }} breadcrumb={{ includeRoot: { url: `/${page.slugs[0]}/` }, includePage: true, 'aria-label': '当前位置' }} tableOfContent={{ enabled: outline !== false, style: 'clerk' }} tableOfContentPopover={{ enabled: outline !== false, style: 'clerk' }}>
+      <DocsBody id="main-content"><div data-search-content>{content}<span data-search-content-end /></div></DocsBody>
       <a className="back-to-top" href="#main-content">回到顶部 ↑</a>
       <SiteFooter />
     </DocsPage>
