@@ -8,6 +8,7 @@ const nextConfig = {
   images: { unoptimized: true },
   reactStrictMode: true,
   poweredByHeader: false,
+  agentRules: false,
   // This archive is large: avoid oversubscribing memory on Pages runners.
   experimental: { cpus: 2 },
 };
