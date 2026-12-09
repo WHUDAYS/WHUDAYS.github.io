@@ -3,11 +3,8 @@ import test from 'node:test';
 import path from 'node:path';
 import { createHistoryReader, mapAuthor } from 'fumadocs-page-history/git';
 import { remarkGitChangelog } from 'fumadocs-page-history/remark';
-import config from '../source.config.ts';
+import { historyOptions } from '../lib/mdx-options.ts';
 import { buildAuthorMappings } from '../lib/people.js';
-
-const historyOptions = config.mdxOptions.remarkPlugins([])
-  .find(plugin => Array.isArray(plugin) && plugin[0] === remarkGitChangelog)[1];
 
 test('页面迁移和分支合并后仍保留原作者的建页提交', async () => {
   const commits = await createHistoryReader(historyOptions).read('docs/about/hq/2026.mdx');
